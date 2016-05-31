@@ -1,4 +1,4 @@
-# Welcome to the dsqin java wiki!
+# Welcome to the dsqin wiki!
 
 just do yourself......
 
