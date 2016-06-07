@@ -18,4 +18,4 @@ JVM（Java Virtual Machine）Java虚拟机简称，是介于应用程序和操�
 
 4.方法区：线程共享内存区域，用于存储被虚拟机加载的类信息、静态变量、常量和编译器编译过的代码等，又被称为：永久区
 
-5.堆：JVM内存中最大的一块内存区域，用于存储类对象，该区域被所有线程共享，是JVM垃圾回收的主要区域；主流的Hotspot采用分代结构，分为年轻代、老年代，年轻代又分为eden区和两个相等的survior区；堆的具体结构和垃圾回收机制将在[JVM之GC机制](https://github.com/dsqin/learn-road/wiki/JVM_GC)中详细介绍。
+5.堆：JVM内存中最大的一块内存区域，用于存储类对象，该区域被所有线程共享，是JVM垃圾回收的主要区域；主流的Hotspot采用分代结构，分为年轻代、老年代，年轻代又分为eden区和两个相等的survior区；堆的具体结构和垃圾回收机制将在[JVM之GC机制](https://github.com/dsqin/learn-road/wiki/JVM_GC%E6%9C%BA%E5%88%B6)中详细介绍。
