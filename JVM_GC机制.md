@@ -5,9 +5,9 @@
 
 ![堆的分代模式](https://github.com/dsqin/learn-road/blob/master/jvm_memory_heap2.png)
 
-1.Eden区： 
+1.Eden区： 内存分配的优先区域
 
-2.Survior区：
+2.Survior区：两个大小相同的区域，用于存放Eden区垃圾回收后存活的对象，保持一个Survior区是空的
 
-3.Old区：
+3.Old区：用于存放Survior区超过一定年代的对象
 
