@@ -1,1 +1,8 @@
 # JVM之GC机制
+* GC是垃圾回收（Gabage Collection）的缩写，用于回收内存中已不再使用的内存区域，整理内存空间，Java程序不需要应用本身手动进行GC，JVM虚拟机自动进行垃圾回收。了解GC机制首先需要了知晓JVM内存模型（重点为堆）的结构和内存分配策略。
+
+* 堆的分代模型
+
+![堆的分代模式](https://github.com/dsqin/learn-road/blob/master/jvm_memory_heap.png)
+
+
