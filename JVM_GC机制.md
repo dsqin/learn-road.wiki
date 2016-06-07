@@ -3,6 +3,11 @@
 
 * 堆的分代模型
 
-![堆的分代模式](https://github.com/dsqin/learn-road/blob/master/jvm_memory_heap.png)
+![堆的分代模式](https://github.com/dsqin/learn-road/blob/master/jvm_memory_heap2.png)
 
+1.Eden区： 
+
+2.Survior区：
+
+3.Old区：
 
