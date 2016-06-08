@@ -26,7 +26,9 @@
 
 1. 对象优先在Eden区进行分配（大对象除外）
 2. 如果Eden区空间不足，进行young gc
+3. 如果Survior from区已满，将进行一次gc，将from区的对象根据年代，一部分复制至Survior to区，一部分复制至Old区，并将From区清空；from区和to区交互职责
+4. 如果步骤3中的Old区空间不足，则进行一次full gc，整理Old区的对象
 
 > young gc的步骤为：将Eden区存活的对象复制至Survior From区，清空Eden区
+> full gc的步骤为：将Old区的对象按照引用进行清理
 
-3. 如果Survior From区已满，将进行一次gc，将From区的对象根据年代，一部分复制至Survior To区，一部分复制至Old区，并将From区清空
