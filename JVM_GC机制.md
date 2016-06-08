@@ -3,11 +3,18 @@
 
 * 堆的分代模型
 
+堆的分代模型是现代JVM堆的主流模型（Hotspot等）
 ![堆的分代模式](https://github.com/dsqin/learn-road/blob/master/jvm_memory_heap2.png)
 
-1.Eden区： 内存分配的优先区域
+1.Eden区： 内存分配的优先区域，大多数对象均在此区域进行内存分配
 
-2.Survior区：两个大小相同的区域，用于存放Eden区垃圾回收后存活的对象，保持一个Survior区是空的
+2.Survior区：两个大小相同的区域，用于存放Eden区垃圾回收后存活的对象，始终保持一个Survior区是空的
 
 3.Old区：用于存放Survior区超过一定年代的对象
 
+* 堆内存分配原则
+
+1. 优先从Eden区进行分配
+2. 大对象和长期存活的对象直接进入老年代
+> 大对象的大小可以通过参数：-XX:PretenureSizeThreshold设置
+* 
