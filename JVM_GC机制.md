@@ -17,6 +17,9 @@
 1. 优先从Eden区进行分配
 2. 大对象和长期存活的对象直接进入老年代
 
-> 大对象的大小可以通过参数：-XX:PretenureSizeThreshold设置
+> 大对象的大小限制可以通过参数：-XX:PretenureSizeThreshold设置
 
-* 
+* GC过程
+
+示例图：
+![gc过程示例图](https://github.com/dsqin/learn-road/blob/master/jvm_gc_peroid.png)
