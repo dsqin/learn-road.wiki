@@ -47,3 +47,11 @@
 
 吞吐量优先的应用:一般吞吐量优先的应用都有一个很大的年轻代和一个较小的年老代.原因是,这样可以尽可能回收掉大部分短期对象,减少中期的对象,而年老代尽存放长期存活对象.
 较小堆引起的碎片问题
+
+
+UseSerialGC 是”Serial”+”Serial Old”
+UseParNewGC 是”ParNew”+”Serial Old”
+UseConcMarkSweepGC 是”ParNew”+”CMS”+”Serial Old”。大多数时候是使用”CMS”来手机老年代，当并发模式失败的时候使用”Serial Old”
+UseParallelGC 是”Parallel Scavenge”+”Serial Old”
+“CMS”是一个并发、短暂停的收集器。
+UseParallelOldGC 是”Parallel Scavenge”+”Parallel Old”
