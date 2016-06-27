@@ -49,9 +49,26 @@
 较小堆引起的碎片问题
 
 
-UseSerialGC 是”Serial”+”Serial Old”
-UseParNewGC 是”ParNew”+”Serial Old”
-UseConcMarkSweepGC 是”ParNew”+”CMS”+”Serial Old”。大多数时候是使用”CMS”来手机老年代，当并发模式失败的时候使用”Serial Old”
-UseParallelGC 是”Parallel Scavenge”+”Serial Old”
-“CMS”是一个并发、短暂停的收集器。
-UseParallelOldGC 是”Parallel Scavenge”+”Parallel Old”
+> Serial”是一个单线程、stop-the-world、使用复制算法的收集器。
+
+> “ParNew” 是一个多线程、stop-the-world、使用复制算法的收集器。和”Parallel Scavenge”不同，它可以和”CMS”收集器一起使用。比如说，”ParNew”做了同步需要，以便它能在CMS的并发阶段继续运行。
+
+> “Parallel Scavenge” 是一个多线程、stop-the-world、复制算法的收集器。
+
+> “Serial Old”是一个单线程 、stop-the-world、使用标记-清除-压缩的收集器。
+
+> “CMS”是一个并发、短暂停的收集器。
+
+> “Parallel Old”是多线程、使用压缩算法的收集器。
+
+> UseSerialGC 是”Serial”+”Serial Old”
+
+> UseParNewGC 是”ParNew”+”Serial Old”
+
+> UseConcMarkSweepGC 是”ParNew”+”CMS”+”Serial Old”。大多数时候是使用”CMS”来手机老年代，当并发模式失败的时候使用”Serial Old”
+
+> UseParallelGC 是”Parallel Scavenge”+”Serial Old”
+
+> “CMS”是一个并发、短暂停的收集器。
+
+> UseParallelOldGC 是”Parallel Scavenge”+”Parallel Old”
